@@ -24,6 +24,10 @@ Backend mengizinkan origin Chrome tersebut melalui `CORS_ORIGIN` di `backend/.en
 
 Jika `flutter create` membuat `test/widget_test.dart`, hapus file tes contoh tersebut karena masih mengacu ke aplikasi `MyApp` bawaan Flutter.
 
+### Ikon aplikasi Android
+
+`web/logo-celaket.png` dipakai untuk aset web; ikon launcher APK terpisah di `android/app/src/main/res/mipmap-*/ic_launcher.png`. Setelah mengganti logo, perbarui ikon mipmap, build APK baru, lalu pasang APK tersebut di perangkat Android.
+
 ### Menghubungkan HP Android melalui USB debugging
 
 Database MySQL tidak diakses langsung oleh aplikasi mobile. HP mengakses REST API backend yang berjalan di komputer; backend-lah yang terhubung ke MySQL di `localhost`.
